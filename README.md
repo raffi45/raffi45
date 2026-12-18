@@ -49,21 +49,6 @@ I love turning raw data into insights people can act on — from SQL databases a
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**Dashboard DIJ**](https://github.com/raffi45/Dahboard_DIJ_NBX) | Interactive dashboard for electrical distribution network data, including isolated systems and rural electrification | JavaScript |
-| [**GeoSurvey360**](https://github.com/raffi45/GeoSurvey360-) | Web-based geographic survey tool | HTML |
-| [**Student On-Time Graduation Prediction**](https://github.com/raffi45/prediction_of_students_on-time_graduation) | Machine-learning model predicting whether students graduate on time | Python · Jupyter |
-| [**Retail Transaction EDA**](https://github.com/raffi45/ExploratoryDataAnalysisEDA_Retail_Transaction_Dataset) | Exploratory data analysis of a retail transaction dataset | Python · Jupyter |
-| [**Employee Database Management**](https://github.com/raffi45/Employee_Database_management) | Relational database design and queries for employee data | T-SQL |
-| [**Simple Solar Power Plant**](https://github.com/raffi45/simple_solar_power_plant) | Simple solar power plant monitoring / calculation app | PHP |
-| [**MyDuit**](https://github.com/raffi45/MYDUIT) | Personal finance web app | JavaScript |
-| [**SmileHub**](https://github.com/raffi45/smilehub) | Backend service built with Go | Go |
-| [**LearNcode**](https://github.com/raffi45/LearNcode_MobilleApps_With_FireBase) | Mobile learning app with Firebase | Kotlin |
-
----
 
 ### 📈 GitHub Stats
 
