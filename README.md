@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Raffi+Nandyka+Putra+%F0%9F%91%8B;Data+Analyst+%7C+BI+%7C+GIS;Turning+data+into+dashboards+%F0%9F%93%8A" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Raffi+Nandyka+Putra+%F0%9F%91%8B;Data+Analyst+%7C+BI+%7C+GIS;solve+any+problem+with+solution+%F0%9F%93%8A" alt="Typing SVG" />
 
 **Informatics Engineering · Data Analytics · Business Intelligence · GIS Mapping**
 
